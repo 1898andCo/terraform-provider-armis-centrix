@@ -9,26 +9,26 @@ workflows:
         - 'actions/setup-go@v6.5.0'
         - 'github/codeql-action@v4.39.4'
         - 'step-security/golangci-lint-action@v9.3.0'
-        - 'step-security/harden-runner@v2.24.0'
+        - 'step-security/harden-runner@v2.24.1'
     '.github/workflows/provider-tests.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v6.5.0'
-        - 'step-security/harden-runner@v2.24.0'
+        - 'step-security/harden-runner@v2.24.1'
         - 'step-security/setup-terraform@v4.0.1'
     '.github/workflows/release.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v6.5.0'
         - 'step-security/ghaction-import-gpg@v7.0.0'
         - 'step-security/goreleaser-action@v7.3.0'
-        - 'step-security/harden-runner@v2.24.0'
+        - 'step-security/harden-runner@v2.24.1'
     '.github/workflows/sweep.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v6.5.0'
-        - 'step-security/harden-runner@v2.24.0'
+        - 'step-security/harden-runner@v2.24.1'
     '.github/workflows/validate-codeowners.yml':
         - 'actions/checkout@v7.0.1'
         - 'step-security/codeowners-validator@v0.7.4'
-        - 'step-security/harden-runner@v2.24.0'
+        - 'step-security/harden-runner@v2.24.1'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -70,9 +70,9 @@ dependencies:
         commit: 'sha1-e91207bb836a83eca7cb8b2e61024bcb6dc3c458'
         owner_id: 88700172
         repo_id: 1235248494
-    'step-security/harden-runner@v2.24.0':
-        ref: 'v2.24.0'
-        commit: 'sha1-a0aec960f8e7f7f2a0335a089fb53d28a4bedeab'
+    'step-security/harden-runner@v2.24.1':
+        ref: 'v2.24.1'
+        commit: 'sha1-2729a7c62761011636927c1fdd6ae297c79cf96c'
         owner_id: 88700172
         repo_id: 422287306
     'step-security/setup-terraform@v4.0.1':
