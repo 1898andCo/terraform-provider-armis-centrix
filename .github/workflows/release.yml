@@ -41,7 +41,7 @@ jobs:
           go-version-file: 'go.mod'
           cache: true
       - name: Import GPG key
-        uses: step-security/ghaction-import-gpg@v7.0.0
+        uses: step-security/ghaction-import-gpg@v7.1.0
         id: import_gpg
         with:
           gpg_private_key: ${{ secrets.GPG_PRIVATE_KEY }}
