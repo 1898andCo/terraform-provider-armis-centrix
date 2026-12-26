@@ -18,7 +18,7 @@ workflows:
     '.github/workflows/release.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v6.5.0'
-        - 'step-security/ghaction-import-gpg@v7.0.0'
+        - 'step-security/ghaction-import-gpg@v7.1.0'
         - 'step-security/goreleaser-action@v7.3.0'
         - 'step-security/harden-runner@v2.24.1'
     '.github/workflows/sweep.yml':
@@ -55,9 +55,9 @@ dependencies:
         commit: 'sha1-073378e2c16714d69ac00356acebdb7505d82c7e'
         owner_id: 88700172
         repo_id: 1216612313
-    'step-security/ghaction-import-gpg@v7.0.0':
-        ref: 'v7.0.0'
-        commit: 'sha1-c0b4a334b9b72bfaaebec86ef022a78a5b17f828'
+    'step-security/ghaction-import-gpg@v7.1.0':
+        ref: 'v7.1.0'
+        commit: 'sha1-d6aaf836aabea1ab539292970226d42874f76b7f'
         owner_id: 88700172
         repo_id: 726727642
     'step-security/golangci-lint-action@v9.3.0':
